@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 210 297">
+<title>Chong chóng giấy A4 – bản tô màu</title>
+<style>text{font-family:Arial,sans-serif}.d{font-weight:800}</style>
+<defs>
+<pattern id="keo" width="2.4" height="2.4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+<rect width="2.4" height="2.4" fill="#f1f1f1"/>
+<line x1="0" y1="0" x2="0" y2="2.4" stroke="#b9b9b9" stroke-width=".6"/></pattern>
+</defs>
+<rect width="210" height="4" fill="#ef684f"/>
+<a href="https://nhaytuong.com/" target="_blank">
+<rect x="13" y="7" width="48" height="14" fill="#fff"/>
+<g transform="translate(15 9)">
+<rect width="10" height="10" rx="3" fill="#ef684f" transform="rotate(-6 5 5)"/>
+<path d="M2.2 5.2 5 2.8l2.8 2.4v2.6a.7.7 0 0 1-.7.7H2.9a.7.7 0 0 1-.7-.7Z" fill="#fff"/>
+<circle cx="5" cy="5.6" r="1.2" fill="#ffd45c"/></g>
+<text x="28" y="13" font-size="2.5" font-weight="800" fill="#ce4b35" text-anchor="start" letter-spacing=".5">NHÀ Ý TƯỞNG</text>
+<text x="28" y="18.2" font-size="2.4" font-weight="400" fill="#5f706d" text-anchor="start" >nhaytuong.com</text></a>
+<text x="15" y="29" font-size="8.5" font-weight="800" fill="#173b36" text-anchor="start" class="d" >Chong chóng giấy · bản tô màu</text>
+<text x="15" y="35" font-size="3" font-weight="400" fill="#5f706d" text-anchor="start" >Cắt hình vuông, cắt 4 đường chéo, gập 4 góc có chấm vào tâm</text>
+<path d="M105 132L30.0 57.0L180.0 57.0Z" fill="#fff"/>
+<path d="M105 132L180.0 57.0L180.0 207.0Z" fill="#fff"/>
+<path d="M105 132L180.0 207.0L30.0 207.0Z" fill="#fff"/>
+<path d="M105 132L30.0 207.0L30.0 57.0Z" fill="#fff"/>
+<path d="M136.82 156.82L138.67 161.27L143.48 161.66L139.82 164.79L140.93 169.48L136.82 166.97L132.71 169.48L133.82 164.79L130.16 161.66L134.97 161.27Z" stroke="#173b36" stroke-width=".6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M73.18 156.82L75.03 161.27L79.84 161.66L76.18 164.79L77.29 169.48L73.18 166.97L69.07 169.48L70.18 164.79L66.52 161.66L71.33 161.27Z" stroke="#173b36" stroke-width=".6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M73.18 93.18L75.03 97.63L79.84 98.02L76.18 101.15L77.29 105.84L73.18 103.33L69.07 105.84L70.18 101.15L66.52 98.02L71.33 97.63Z" stroke="#173b36" stroke-width=".6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M136.82 93.18L138.67 97.63L143.48 98.02L139.82 101.15L140.93 105.84L136.82 103.33L132.71 105.84L133.82 101.15L130.16 98.02L134.97 97.63Z" stroke="#173b36" stroke-width=".6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="30.0" y="57.0" width="150" height="150" fill="none" stroke="#173b36" stroke-width=".45" stroke-linejoin="round"/>
+<line x1="30.0" y1="57.0" x2="82.5" y2="109.5" stroke="#173b36" stroke-width=".45"/>
+<line x1="180.0" y1="57.0" x2="127.5" y2="109.5" stroke="#173b36" stroke-width=".45"/>
+<line x1="180.0" y1="207.0" x2="127.5" y2="154.5" stroke="#173b36" stroke-width=".45"/>
+<line x1="30.0" y1="207.0" x2="82.5" y2="154.5" stroke="#173b36" stroke-width=".45"/>
+<circle cx="37.0" cy="59.5" r="1.6" fill="#fff" stroke="#173b36" stroke-width=".45"/>
+<circle cx="177.5" cy="64.0" r="1.6" fill="#fff" stroke="#173b36" stroke-width=".45"/>
+<circle cx="173.0" cy="204.5" r="1.6" fill="#fff" stroke="#173b36" stroke-width=".45"/>
+<circle cx="32.5" cy="200.0" r="1.6" fill="#fff" stroke="#173b36" stroke-width=".45"/>
+<circle cx="105" cy="132" r="1.8" fill="#fff" stroke="#173b36" stroke-width=".45"/>
+<rect x="20" y="222" width="170" height="52" rx="4" fill="#fff3dc"/>
+<text x="25" y="230" font-size="4.2" font-weight="800" fill="#173b36" text-anchor="start" class="d" >Cách làm</text>
+<circle cx="28" cy="238.2" r="3" fill="#ef684f"/>
+<text x="28" y="239.3" font-size="2.9" font-weight="800" fill="#fff" text-anchor="middle" >1</text>
+<text x="34" y="239.3" font-size="3" font-weight="400" fill="#173b36" text-anchor="start" >Cắt hình vuông theo viền, rồi cắt 4 đường chéo từ góc — dừng ở cuối nét, không cắt tới tâm.</text>
+<circle cx="28" cy="247.2" r="3" fill="#ef684f"/>
+<text x="28" y="248.3" font-size="2.9" font-weight="800" fill="#fff" text-anchor="middle" >2</text>
+<text x="34" y="248.3" font-size="3" font-weight="400" fill="#173b36" text-anchor="start" >Đục lỗ ở 4 chấm góc và chấm tâm (người lớn dùng ghim hoặc bút chì nhọn).</text>
+<circle cx="28" cy="256.2" r="3" fill="#ef684f"/>
+<text x="28" y="257.3" font-size="2.9" font-weight="800" fill="#fff" text-anchor="middle" >3</text>
+<text x="34" y="257.3" font-size="3" font-weight="400" fill="#173b36" text-anchor="start" >Lần lượt uốn (không gập nếp) 4 góc có chấm vào tâm, chồng lên nhau.</text>
+<circle cx="28" cy="265.2" r="3" fill="#ef684f"/>
+<text x="28" y="266.3" font-size="2.9" font-weight="800" fill="#fff" text-anchor="middle" >4</text>
+<text x="34" y="266.3" font-size="3" font-weight="400" fill="#173b36" text-anchor="start" >Xuyên đinh ghim qua 4 góc + tâm, cắm vào đầu đũa hoặc ống hút giấy. Thổi thử!</text>
+<line x1="15" y1="282" x2="195" y2="282" stroke="#dce7e4" stroke-width=".4"/>
+<text x="15" y="287.5" font-size="2.6" font-weight="400" fill="#5f706d" text-anchor="start" >In khổ A4, chọn tỉ lệ 100% (Kích thước thật / Actual size).</text>
+<g transform="translate(15 290.5)">
+<rect width="20" height="2" fill="#173b36"/>
+<rect x="10" width="10" height="2" fill="#fff" stroke="#173b36" stroke-width=".3"/></g>
+<text x="38" y="292.4" font-size="2.4" font-weight="400" fill="#5f706d" text-anchor="start" >← đo đủ 2 cm là in đúng cỡ</text>
+<text x="195" y="287.5" font-size="2.4" font-weight="400" fill="#98aaa7" text-anchor="end" >Miễn phí cho gia đình và lớp học · không bán lại</text>
+<a href="https://nhaytuong.com/" target="_blank">
+<rect x="170" y="289" width="27" height="5.5" fill="#fff"/>
+<text x="195" y="292.6" font-size="2.8" font-weight="800" fill="#ce4b35" text-anchor="end" >nhaytuong.com</text></a></svg>
